@@ -1,0 +1,1 @@
+Este projeto tem o intuito de criar um sistema para automatizar o processo de inicialização a técnica de microscopia confocal de varredura à laser, deixando assim um sistema mais eficiente e mais fácil de ser utilizado.

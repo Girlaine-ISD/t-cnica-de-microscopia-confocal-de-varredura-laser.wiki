@@ -1,0 +1,2 @@
+Welcome to the t-cnica-de-microscopia-confocal-de-varredura-laser wiki!
+A microscopia confocal baseada-se na iluminação por varredura a laser, ponto-a-ponto, de um espécime biológico normalmente tratado ou marcado com compostos fluorescentes. A luz refletida pela amostra (usualmente sob a forma de fluorescência) atravessa uma abertura mecânica ou íris (pinhole) que bloqueia feixes provenientes de pontos acima e abaixo do plano focal
